@@ -1,2 +1,16 @@
-# applied-ai-engineering
-Applied AI Engineering
+# Applied AI Progress
+- [ ] Embeddings and semantic search
+- [ ] Document processing and chunking
+- [ ] Vector databases
+- [ ] RAG from scratch
+- [ ] Advanced retrieval and reranking
+- [ ] RAG evaluation
+- [ ] LangChain fundamentals
+- [ ] Tool calling and agents
+- [ ] LangGraph state and execution
+- [ ] Persistence and human-in-the-loop
+- [ ] Agentic RAG and multi-agent systems
+- [ ] MCP integrations
+- [ ] Local inference and optimization
+- [ ] Production AI engineering
+- [ ] Capstone application
